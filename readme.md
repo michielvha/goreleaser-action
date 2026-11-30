@@ -88,7 +88,7 @@ Run `go test -count=1 ./...` and `shellcheck scripts/*.sh`. Fresh test execution
 required because Go's result cache does not track changes to Bash subprocesses.
 Go module/compiler caching stays enabled. The signing tests and ephemeral-key
 generator use the standard library and GnuPG; targeted manifest contracts use
-`go.yaml.in/yaml/v3`. Bun is not required.
+`go.yaml.in/yaml/v4`. Bun is not required.
 
 - Signing tests generate disposable keys, import signing subkeys, sign and verify
   checksums, detect tampering, reject invalid inputs, and check keyring isolation
